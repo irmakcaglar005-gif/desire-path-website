@@ -38,7 +38,7 @@ export default function DesirePath() {
       const xa = mobile ? W * 0.7 : tablet ? 34 : contentLeft / 2;
       const xb = mobile ? W * 0.93 : tablet ? W - 34 : W - contentLeft / 2;
       const lmW = mobile ? 64 : tablet ? 84 : Math.min(150, contentLeft - 26);
-      const lmH = lmW * 160 / 120 + (mobile ? 0 : 30);
+      const lmH = lmW * 160 / 120 + (mobile ? 0 : 48);
       const step = mobile ? 620 : tablet ? 760 : 900;
 
       // Everything a landmark must not cover: text, cards, images and colored sections.
@@ -65,13 +65,14 @@ export default function DesirePath() {
       const endY = H - 120;
       const pts = [{ x: xb, y: navH + 110, lm: false }];
       const startSpot = findStop(xb, navH + 170, true);
-      if (startSpot && startSpot.y < navH + 330) Object.assign(pts[0], startSpot, { lm: true });
+      const beside = sp => ({ x: sp.x + (sp.x < W / 2 ? 1 : -1) * lmW * 0.62, y: sp.y, lmX: sp.x, lm: true });
+      if (startSpot && startSpot.y < navH + 330) Object.assign(pts[0], beside(startSpot));
       let y = pts[0].y, right = true;
       while (y + step < endY) {
         y += step; right = !right;
         const x0 = right ? xb : xa;
         const spot = findStop(x0, y, right);
-        if (spot && spot.y < endY - 200 && spot.y > y - step * 0.4) { pts.push({ ...spot, lm: true }); y = spot.y; }
+        if (spot && spot.y < endY - 200 && spot.y > y - step * 0.4) { pts.push(beside(spot)); y = spot.y; }
         else pts.push({ x: x0, y, lm: false });
       }
       pts.push({ x: right ? xa + (xb - xa) * 0.3 : xb - (xb - xa) * 0.3, y: endY, lm: false });
@@ -100,7 +101,7 @@ export default function DesirePath() {
         el.className = "landmark";
         el.style.width = lmW + "px";
         el.innerHTML = `${mobile ? "" : `<span>${lm.name}</span>`}<svg viewBox="0 0 120 160" fill="none" role="img" aria-label="${lm.name}">${lm.svg}</svg>`;
-        el.style.transform = `translate(${(p.x - lmW / 2).toFixed(1)}px, ${(p.y - lmH + 10).toFixed(1)}px)`;
+        el.style.transform = `translate(${(p.lmX - lmW / 2).toFixed(1)}px, ${(p.y - lmH + 10).toFixed(1)}px)`;
         layer.appendChild(el);
         stops.push({ el, y: p.y });
       });
