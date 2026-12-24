@@ -52,7 +52,11 @@ public/
 - the path is rebuilt to fit the page on every route change, resize and content change;
 - the walker always stays on screen (about a quarter of the way down at the top of the page, three quarters by the bottom), faces the direction he's walking and turns around when you scroll back up;
 - arms and legs swing only while he's moving, and the walked part of the trail turns solid orange;
+- every turn of the path is a **stop with an NYC landmark** (Washington Square Arch, Empire State Building, Chrysler Building, Statue of Liberty, Flatiron, Brooklyn Bridge, One WTC, Grand Central, Unisphere, Wonder Wheel). Each stop looks for the nearest empty spot so landmarks never cover text or cards; on laptops they sit in the side margins. The landmark lights up when he arrives;
+- a short trail of footprints follows him, so the road still reads where the path passes behind cards;
 - with "Reduce motion" on, he still follows the scroll but without the walking animation.
+
+To add or reorder landmarks, edit `src/data/landmarks.js` (each one is a small SVG drawing on a 120 × 160 canvas).
 
 ## Responsive
 
