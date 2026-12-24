@@ -312,7 +312,7 @@ fieldset.field{border:0;padding:0;margin:0}
 
 /* ---------- landmarks at each stop + footprints ---------- */
 .landmark{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;transition:filter .3s ease}
-.landmark svg{width:100%;height:auto;overflow:visible;transition:transform .35s ease;transform-origin:50% 100%}
+.path-layer .landmark svg{position:static;width:100%;height:auto;overflow:visible;transition:transform .35s ease;transform-origin:50% 100%}
 .landmark span{position:relative;z-index:1;margin-bottom:18px;padding:3px 7px;border-radius:6px;background:rgba(243,238,228,.94);font:500 10px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center;max-width:150%;transition:color .3s}
 .landmark.is-here svg{transform:scale(1.08)}
 .landmark.is-here span{color:var(--ember)}
