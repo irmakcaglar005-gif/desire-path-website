@@ -3,6 +3,21 @@ import { useLocation } from "react-router-dom";
 import { LANDMARKS } from "../data/landmarks.js";
 
 const SVGNS = "http://www.w3.org/2000/svg";
+// Boxes around the actual lines of text (and each chip/button), not the full-width blocks around them,
+// so the road only breaks right where words are.
+function tightRects(els) {
+  const out = [];
+  const range = document.createRange();
+  for (const el of els) {
+    if (el.matches(".chips, .btn-row, .legend, .filters, .compass")) {
+      for (const c of el.children) { const r = c.getBoundingClientRect(); if (r.width && r.height) out.push(r); }
+      continue;
+    }
+    range.selectNodeContents(el);
+    for (const r of range.getClientRects()) if (r.width > 2 && r.height > 2) out.push(r);
+  }
+  return out;
+}
 const SOLID_PARENTS = ".card, .section--dark, .section--orange, .board, .form, .scenario-card, .draw-card, .response, .person, .table, .site-footer";
 const TEXT_BLOCKS = "main h1, main h2, main h3, main p, main li, main .label, main .eyebrow, main .num, main .link-arrow, main .chips, main .btn-row, main .legend, main .filters, main .figcap, main .compass, main blockquote";
 const OBSTACLES = "main h1, main h2, main h3, main p, main .card, main .btn, main img, main .chip, main table, main .legend, main .person, main .placeholder, main .num, main .eyebrow, main .label, main blockquote, main .zone-row, main .station, main .compass, main .circle, main form, main .scenario-card, main .response, main li, main .filters, main .chapter-nav, main .section--dark, main .section--orange, main .board, main .deck-art, main .badge, main .stats, main .link-arrow";
@@ -92,7 +107,7 @@ export default function DesirePath() {
       // any text sitting on the page background, so nothing overlays the page and scrolling stays cheap.
       const pad = mobile ? 8 : 14;
       const toBoxes = rects => rects.map(r => ({ l: r.left + window.scrollX - pad, t: r.top + window.scrollY - pad, r: r.right + window.scrollX + pad, b: r.bottom + window.scrollY + pad }));
-      const pageText = [...document.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(SOLID_PARENTS)).map(el => el.getBoundingClientRect()).filter(r => r.width > 0 && r.height > 0);
+      const pageText = tightRects([...document.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(SOLID_PARENTS)));
       const boxes = toBoxes(pageText);
       holeRects = boxes;
       const guide = document.createElementNS(SVGNS, "path");
@@ -147,7 +162,7 @@ export default function DesirePath() {
         river.className = "river";
         river.setAttribute("aria-hidden", "true");
         const name = riverN++ % 2 === 0 ? "East River" : "Hudson River";
-        const secText = [...sec.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(".card, .river")).map(el => el.getBoundingClientRect()).filter(q => q.width > 0);
+        const secText = tightRects([...sec.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(".card, .river")));
         const rd = riverPieces(riverBoxes(secText));
         river.innerHTML = `<svg viewBox="0 ${top.toFixed(1)} ${W} ${r.height.toFixed(1)}" preserveAspectRatio="none"><path d="${rd}" class="river-water" stroke-width="${mobile ? 46 : 84}"/><path d="${rd}" class="river-waves"/><path d="${rd}" class="river-waves river-waves--2"/></svg><span>${name}</span>`;
         sec.prepend(river);
