@@ -19,15 +19,14 @@ export default function DesirePath() {
   const layerRef = useRef(null);
   const walkerRef = useRef(null);
   const trailRef = useRef(null);
-  const coversRef = useRef(null);
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const layer = layerRef.current, walker = walkerRef.current, trail = trailRef.current, covers = coversRef.current;
-    if (!layer || !walker || !trail || !covers) return;
+    const layer = layerRef.current, walker = walkerRef.current, trail = trailRef.current;
+    if (!layer || !walker || !trail) return;
     const steps = [...trail.children];
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let pathEl, walkedEl, lut = [], total = 0, current = 0, target = 0, facing = 1, raf = null, idle = null, rebuildT = null, stops = [], dir = 1, zones = [], mode = "walk", holeRects = [];
+    let pathEl, walkedEl, lut = [], total = 0, current = 0, target = 0, facing = 1, raf = null, idle = null, rebuildT = null, stops = [], dir = 1, zones = [], mode = "walk", holeRects = [], pieces = [], riverPieces = () => "", riverBoxes = () => [];
 
     function build() {
       const W = document.documentElement.clientWidth;
@@ -89,20 +88,49 @@ export default function DesirePath() {
       const svg = document.createElementNS(SVGNS, "svg");
       svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
       svg.setAttribute("preserveAspectRatio", "none");
-      // The road fades out under text and comes back on the other side, instead of running through the words:
-      // soft page-colored patches sit between the road and any text that's directly on the page background.
-      const textEls = [...document.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(SOLID_PARENTS));
-      const textRects = textEls.map(el => el.getBoundingClientRect()).filter(r => r.width > 0 && r.height > 0);
-      holeRects = textRects.map(r => ({ l: r.left + window.scrollX - 4, t: r.top + window.scrollY - 4, r: r.right + window.scrollX + 4, b: r.bottom + window.scrollY + 4 }));
-      const pad = mobile ? 6 : 10;
-      covers.innerHTML = textRects.map(r => `<i style="left:${(r.left + window.scrollX - pad).toFixed(0)}px;top:${(r.top + window.scrollY - pad).toFixed(0)}px;width:${(r.width + pad * 2).toFixed(0)}px;height:${(r.height + pad * 2).toFixed(0)}px"></i>`).join("");
-      covers.style.height = H + "px";
-      const road = svg;
-      const mk = (cls, sw) => { const p = document.createElementNS(SVGNS, "path"); p.setAttribute("d", d); p.setAttribute("class", cls); if (sw) p.setAttribute("stroke-width", sw); road.appendChild(p); return p; };
-      mk("path-band", mobile ? 18 : 30);
-      pathEl = mk("path-dots", 3);
-      walkedEl = mk("path-walked");
-      const tmpPath = pathEl; const total0 = () => pathEl.getTotalLength();
+      // The road slips under text and comes back on the other side. It's drawn as separate pieces that skip
+      // any text sitting on the page background, so nothing overlays the page and scrolling stays cheap.
+      const pad = mobile ? 8 : 14;
+      const toBoxes = rects => rects.map(r => ({ l: r.left + window.scrollX - pad, t: r.top + window.scrollY - pad, r: r.right + window.scrollX + pad, b: r.bottom + window.scrollY + pad }));
+      const pageText = [...document.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(SOLID_PARENTS)).map(el => el.getBoundingClientRect()).filter(r => r.width > 0 && r.height > 0);
+      const boxes = toBoxes(pageText);
+      holeRects = boxes;
+      const guide = document.createElementNS(SVGNS, "path");
+      guide.setAttribute("d", d);
+      guide.setAttribute("fill", "none"); guide.setAttribute("stroke", "none");
+      svg.appendChild(guide); // kept in the DOM so length measurements work in every browser
+      const guideLen = guide.getTotalLength();
+      // visible pieces of the path: [{from, to, d}]
+      pieces = (holes => {
+        const out = []; let cur = null;
+        for (let l = 0; l <= guideLen + 4; l += 4) {
+          const L = Math.min(l, guideLen), q = guide.getPointAtLength(L);
+          const hidden = holes.some(h => q.x > h.l && q.x < h.r && q.y > h.t && q.y < h.b);
+          if (!hidden) { if (!cur) { cur = { from: L, pts: [] }; out.push(cur); } cur.pts.push(q); cur.to = L; }
+          else cur = null;
+          if (L === guideLen) break;
+        }
+        return out.filter(pc => pc.pts.length > 14).map(pc => ({ from: pc.from, to: pc.to, d: "M" + pc.pts.map(q => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join("L") }));
+      })(boxes);
+      const mkPiece = (pc, cls, sw) => { const e = document.createElementNS(SVGNS, "path"); e.setAttribute("d", pc.d); e.setAttribute("class", cls); if (sw) e.setAttribute("stroke-width", sw); svg.appendChild(e); return e; };
+      pieces.forEach(pc => mkPiece(pc, "path-band", mobile ? 18 : 30));
+      pieces.forEach(pc => mkPiece(pc, "path-dots", 3));
+      pieces.forEach(pc => { pc.el = mkPiece(pc, "path-walked"); pc.len = pc.el.getTotalLength(); pc.el.style.strokeDasharray = `${pc.len} ${pc.len}`; pc.el.style.strokeDashoffset = String(pc.len); });
+      pathEl = guide;
+      walkedEl = null;
+      const tmpPath = guide; const total0 = () => guideLen;
+      // same idea for rivers, in each dark section's own coordinates
+      riverPieces = holes => (() => {
+        const out = []; let cur = null;
+        for (let l = 0; l <= guideLen + 4; l += 4) {
+          const L = Math.min(l, guideLen), q = guide.getPointAtLength(L);
+          const hidden = holes.some(h => q.x > h.l && q.x < h.r && q.y > h.t && q.y < h.b);
+          if (!hidden) { if (!cur) { cur = []; out.push(cur); } cur.push(q); } else cur = null;
+          if (L === guideLen) break;
+        }
+        return out.filter(p => p.length > 14).map(p => "M" + p.map(q => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join("L")).join(" ");
+      })();
+      riverBoxes = toBoxes;
       layer.appendChild(svg);
 
       // Rivers: the road is hidden behind dark sections, so he crosses them by boat on the East / Hudson River.
@@ -119,9 +147,9 @@ export default function DesirePath() {
         river.className = "river";
         river.setAttribute("aria-hidden", "true");
         const name = riverN++ % 2 === 0 ? "East River" : "Hudson River";
-        const secCovers = [...sec.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(".card, .river")).map(el => el.getBoundingClientRect()).filter(q => q.width > 0)
-          .map(q => `<i style="left:${(q.left - r.left - 10).toFixed(0)}px;top:${(q.top - r.top - 10).toFixed(0)}px;width:${(q.width + 20).toFixed(0)}px;height:${(q.height + 20).toFixed(0)}px"></i>`).join("");
-        river.innerHTML = `<svg viewBox="0 ${top.toFixed(1)} ${W} ${r.height.toFixed(1)}" preserveAspectRatio="none"><path d="${d}" class="river-water" stroke-width="${mobile ? 46 : 84}"/><path d="${d}" class="river-waves"/><path d="${d}" class="river-waves river-waves--2"/></svg><div class="text-covers text-covers--dark">${secCovers}</div><span>${name}</span>`;
+        const secText = [...sec.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(".card, .river")).map(el => el.getBoundingClientRect()).filter(q => q.width > 0);
+        const rd = riverPieces(riverBoxes(secText));
+        river.innerHTML = `<svg viewBox="0 ${top.toFixed(1)} ${W} ${r.height.toFixed(1)}" preserveAspectRatio="none"><path d="${rd}" class="river-water" stroke-width="${mobile ? 46 : 84}"/><path d="${rd}" class="river-waves"/><path d="${rd}" class="river-waves river-waves--2"/></svg><span>${name}</span>`;
         sec.prepend(river);
         // label near where the path enters the section
         let ly = top + 24, lx = W / 2;
@@ -150,7 +178,6 @@ export default function DesirePath() {
       for (let l = 0; l <= total; l += 6) lut.push([l, pathEl.getPointAtLength(l).y]);
       lut.push([total, pathEl.getPointAtLength(total).y]);
       stops.forEach(st => { st.len = 0; for (const [l, y] of lut) { if (y > st.y) break; st.len = l; } });
-      walkedEl.style.strokeDasharray = `${total} ${total}`;
       computeTarget();
       current = target;
       place();
@@ -180,7 +207,7 @@ export default function DesirePath() {
       const m = z ? z.mode : "walk";
       if (m !== mode) { walker.classList.remove(`mode-${mode}`); walker.classList.add(`mode-${m}`); mode = m; }
       walker.style.transform = `translate(${(pt.x - walker.offsetWidth / 2).toFixed(1)}px, ${(pt.y - walker.offsetHeight + 4).toFixed(1)}px)`;
-      walkedEl.style.strokeDashoffset = String(total - current);
+      for (const pc of pieces) pc.el.style.strokeDashoffset = String(pc.len - Math.max(0, Math.min(pc.len, current - pc.from)));
       // footprints behind him (above the content, so the road shows across cards)
       steps.forEach((dot, k) => {
         const l = current - dir * (k + 1) * 15;
@@ -231,7 +258,6 @@ export default function DesirePath() {
   return (
     <>
       <div className="path-layer" ref={layerRef} aria-hidden="true" />
-      <div className="text-covers" ref={coversRef} aria-hidden="true" />
       <div className="footprints" ref={trailRef} aria-hidden="true">{[0, 1, 2, 3, 4, 5].map(i => <span key={i} />)}</div>
       <div className="walker" ref={walkerRef} aria-hidden="true">
         <svg viewBox="0 0 56 104" width="100%" height="100%" fill="none" overflow="visible">
