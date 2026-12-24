@@ -24,7 +24,7 @@ export default function DesirePath() {
     if (!layer || !walker || !trail) return;
     const steps = [...trail.children];
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let pathEl, walkedEl, lut = [], total = 0, current = 0, target = 0, facing = 1, raf = null, idle = null, rebuildT = null, stops = [], dir = 1;
+    let pathEl, walkedEl, lut = [], total = 0, current = 0, target = 0, facing = 1, raf = null, idle = null, rebuildT = null, stops = [], dir = 1, zones = [], mode = "walk";
 
     function build() {
       const W = document.documentElement.clientWidth;
@@ -90,7 +90,33 @@ export default function DesirePath() {
       mk("path-band", mobile ? 18 : 30);
       pathEl = mk("path-dots", 3);
       walkedEl = mk("path-walked");
+      const tmpPath = pathEl; const total0 = () => pathEl.getTotalLength();
       layer.appendChild(svg);
+
+      // Rivers: the road is hidden behind dark sections, so he crosses them by boat on the East / Hudson River.
+      document.querySelectorAll(".river").forEach(r => r.remove());
+      zones = [];
+      let riverN = 0;
+      document.querySelectorAll("main .section--dark, main .section--orange").forEach(sec => {
+        const r = sec.getBoundingClientRect();
+        const top = r.top + window.scrollY, bottom = top + r.height;
+        const dark = sec.classList.contains("section--dark");
+        zones.push({ top, bottom, mode: dark ? "boat" : "chute" });
+        if (!dark) return;
+        const river = document.createElement("div");
+        river.className = "river";
+        river.setAttribute("aria-hidden", "true");
+        const name = riverN++ % 2 === 0 ? "East River" : "Hudson River";
+        river.innerHTML = `<svg viewBox="0 ${top.toFixed(1)} ${W} ${r.height.toFixed(1)}" preserveAspectRatio="none"><path d="${d}" class="river-water" stroke-width="${mobile ? 46 : 84}"/><path d="${d}" class="river-waves"/><path d="${d}" class="river-waves river-waves--2"/></svg><span>${name}</span>`;
+        sec.prepend(river);
+        // label near where the path enters the section
+        let ly = top + 24, lx = W / 2;
+        for (let l = 0; l <= total0(); l += 8) { const q = tmpPath.getPointAtLength(l); if (q.y >= top + 40) { lx = q.x; ly = q.y; break; } }
+        const lab = river.querySelector("span");
+        lab.style.left = Math.min(W - 140, Math.max(12, lx + 30)) + "px";
+        lab.style.top = (ly - top) + "px";
+      });
+
       // a landmark at every stop that found empty space, in order down the page
       stops = [];
       let n = 0;
@@ -136,12 +162,15 @@ export default function DesirePath() {
       const dx = ahead.x - pt.x;
       if (Math.abs(dx) > 0.4) facing = (dx > 0) === (target >= current) ? 1 : -1;
       walker.classList.toggle("facing-left", facing < 0);
+      const z = zones.find(z => pt.y > z.top + 10 && pt.y < z.bottom - 10);
+      const m = z ? z.mode : "walk";
+      if (m !== mode) { walker.classList.remove(`mode-${mode}`); walker.classList.add(`mode-${m}`); mode = m; }
       walker.style.transform = `translate(${(pt.x - walker.offsetWidth / 2).toFixed(1)}px, ${(pt.y - walker.offsetHeight + 4).toFixed(1)}px)`;
       walkedEl.style.strokeDashoffset = String(total - current);
       // footprints behind him (above the content, so the road shows across cards)
       steps.forEach((dot, k) => {
         const l = current - dir * (k + 1) * 15;
-        if (l < 0 || l > total) { dot.style.opacity = "0"; return; }
+        if (l < 0 || l > total || mode !== "walk") { dot.style.opacity = "0"; return; }
         const q = pathEl.getPointAtLength(l);
         dot.style.opacity = String(0.75 - k * 0.11);
         dot.style.transform = `translate(${(q.x - 3).toFixed(1)}px, ${(q.y - 3).toFixed(1)}px)`;
@@ -180,6 +209,7 @@ export default function DesirePath() {
       window.removeEventListener("load", rebuild);
       ro && ro.disconnect();
       cancelAnimationFrame(raf); clearTimeout(idle); clearTimeout(rebuildT);
+      document.querySelectorAll(".river").forEach(r => r.remove());
     };
   }, [pathname]);
 
@@ -188,8 +218,13 @@ export default function DesirePath() {
       <div className="path-layer" ref={layerRef} aria-hidden="true" />
       <div className="footprints" ref={trailRef} aria-hidden="true">{[0, 1, 2, 3, 4, 5].map(i => <span key={i} />)}</div>
       <div className="walker" ref={walkerRef} aria-hidden="true">
-        <svg viewBox="0 0 56 104" width="100%" height="100%" fill="none">
+        <svg viewBox="0 0 56 104" width="100%" height="100%" fill="none" overflow="visible">
           <g className="flip"><g className="bob">
+            <g className="chute">
+              <path d="M28 28L-8 -16M28 28L64 -16M28 28L14 -22M28 28L42 -22" stroke="#16161A" strokeWidth="1.4" />
+              <path d="M-14 -14C-10 -58 66 -58 70 -14C61 -20 53 -20 49 -14C42 -21 35 -21 28 -14C21 -21 14 -21 7 -14C3 -20 -5 -20 -14 -14Z" fill="#FBF8F2" stroke="#16161A" strokeWidth="2.4" strokeLinejoin="round" />
+              <path d="M7 -14C8 -40 14 -50 28 -52M49 -14C48 -40 42 -50 28 -52" stroke="#E8582C" strokeWidth="5" />
+            </g>
             <g className="arm-a"><path d="M28 30L18 44L15 54" stroke="#16161A" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></g>
             <g className="leg-b"><path d="M25 56L16 76L6 88L10 94" stroke="#16161A" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" /></g>
             <rect x="10" y="26" width="14" height="22" rx="5" fill="#E8582C" />
@@ -197,6 +232,12 @@ export default function DesirePath() {
             <circle cx="30" cy="12" r="9" fill="#16161A" />
             <g className="leg-a"><path d="M25 56L36 74L35 96L43 97" stroke="#16161A" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" /></g>
             <g className="arm-b"><path d="M28 30L38 40L46 47" stroke="#16161A" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></g>
+            <g className="boat">
+              <path d="M44 46L58 104" stroke="#16161A" strokeWidth="3" strokeLinecap="round" /><path d="M54 92l6 14" stroke="#16161A" strokeWidth="6" strokeLinecap="round" />
+              <path d="M-10 72H66L56 92H0Z" fill="#C2410C" stroke="#16161A" strokeWidth="2.4" strokeLinejoin="round" />
+              <path d="M-4 80H60" stroke="#FBF8F2" strokeWidth="2" />
+              <path d="M-16 98c6-4 10 4 16 0s10 4 16 0 10 4 16 0 10 4 16 0 10 4 16 0" stroke="#7FB2E5" strokeWidth="2.4" strokeLinecap="round" />
+            </g>
           </g></g>
         </svg>
       </div>

@@ -319,3 +319,34 @@ fieldset.field{border:0;padding:0;margin:0}
 .footprints{position:absolute;left:0;top:0;width:0;height:0;z-index:44;pointer-events:none}
 .footprints span{position:absolute;left:0;top:0;width:6px;height:6px;border-radius:50%;background:var(--orange);opacity:0;box-shadow:0 0 0 2px rgba(243,238,228,.9)}
 @media (prefers-reduced-motion:reduce){.landmark svg{transition:none}}
+
+/* ---------- rivers in dark sections, boat + parachute modes ---------- */
+.section--dark > *:not(.river),.section--orange > *{position:relative;z-index:1}
+.river{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.river svg{position:absolute;inset:0;width:100%;height:100%}
+.river-water{fill:none;stroke:#1E3A5C;stroke-linecap:round;opacity:.75}
+.river-waves{fill:none;stroke:#7FB2E5;stroke-width:2;stroke-dasharray:10 16;stroke-linecap:round;opacity:.55;animation:river-flow 3s linear infinite}
+.river-waves--2{stroke-dasharray:4 30;stroke-width:3;opacity:.35;animation-duration:5s}
+@keyframes river-flow{to{stroke-dashoffset:-104}}
+.river span{position:absolute;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#7FB2E5;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.river-waves{animation:none}}
+
+.walker .chute,.walker .boat{display:none}
+.walker.mode-chute .chute,.walker.mode-boat .boat{display:block}
+/* parachute: legs dangle, gentle sway */
+.walker.mode-chute .flip{animation:sway 2.4s ease-in-out infinite alternate}
+.walker.mode-chute .leg-a,.walker.mode-chute .leg-b,.walker.mode-chute .arm-a,.walker.mode-chute .arm-b{animation:none!important}
+.walker.mode-chute .arm-a{transform:rotate(-150deg)}
+.walker.mode-chute .arm-b{transform:rotate(-120deg)}
+.walker.mode-chute .leg-a{transform:rotate(8deg)}.walker.mode-chute .leg-b{transform:rotate(-6deg)}
+/* boat: legs tucked inside the hull, boat rocks, he rows */
+.walker.mode-boat .leg-a,.walker.mode-boat .leg-b{display:none}
+.walker.mode-boat .bob{animation:rock 1.6s ease-in-out infinite alternate!important;transform-origin:28px 90px}
+.walker.mode-boat .arm-a{animation:none!important}
+.walker.mode-boat.is-walking .arm-b{animation:row .9s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.walker.facing-left.mode-chute .flip{animation-name:sway-left}
+@keyframes sway-left{from{transform:scaleX(-1) rotate(-6deg)}to{transform:scaleX(-1) rotate(6deg)}}
+@keyframes rock{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes row{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+@media (prefers-reduced-motion:reduce){.walker.mode-chute .flip,.walker.mode-boat .bob{animation:none!important}}
