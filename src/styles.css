@@ -394,3 +394,9 @@ fieldset.field{border:0;padding:0;margin:0}
 .response .traits{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .response .pts.neg{background:#3C3C42}
 .response .pts.zero{background:#3C3C42}
+
+/* soft page-colored patches that let the road slip under text (static layer, no repaint while scrolling) */
+.text-covers{position:absolute;left:0;top:0;width:100%;z-index:1;pointer-events:none;overflow:hidden;contain:strict;will-change:transform}
+.text-covers i{position:absolute;display:block;border-radius:16px;background:var(--bg);box-shadow:0 0 14px 10px var(--bg)}
+.river .text-covers{position:absolute;inset:0;height:auto;contain:none}
+.text-covers--dark i{background:var(--ink);box-shadow:0 0 14px 10px var(--ink)}

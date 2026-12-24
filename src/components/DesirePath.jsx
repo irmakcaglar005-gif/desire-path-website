@@ -3,6 +3,8 @@ import { useLocation } from "react-router-dom";
 import { LANDMARKS } from "../data/landmarks.js";
 
 const SVGNS = "http://www.w3.org/2000/svg";
+const SOLID_PARENTS = ".card, .section--dark, .section--orange, .board, .form, .scenario-card, .draw-card, .response, .person, .table, .site-footer";
+const TEXT_BLOCKS = "main h1, main h2, main h3, main p, main li, main .label, main .eyebrow, main .num, main .link-arrow, main .chips, main .btn-row, main .legend, main .filters, main .figcap, main .compass, main blockquote";
 const OBSTACLES = "main h1, main h2, main h3, main p, main .card, main .btn, main img, main .chip, main table, main .legend, main .person, main .placeholder, main .num, main .eyebrow, main .label, main blockquote, main .zone-row, main .station, main .compass, main .circle, main form, main .scenario-card, main .response, main li, main .filters, main .chapter-nav, main .section--dark, main .section--orange, main .board, main .deck-art, main .badge, main .stats, main .link-arrow";
 
 /**
@@ -17,14 +19,15 @@ export default function DesirePath() {
   const layerRef = useRef(null);
   const walkerRef = useRef(null);
   const trailRef = useRef(null);
+  const coversRef = useRef(null);
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const layer = layerRef.current, walker = walkerRef.current, trail = trailRef.current;
-    if (!layer || !walker || !trail) return;
+    const layer = layerRef.current, walker = walkerRef.current, trail = trailRef.current, covers = coversRef.current;
+    if (!layer || !walker || !trail || !covers) return;
     const steps = [...trail.children];
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let pathEl, walkedEl, lut = [], total = 0, current = 0, target = 0, facing = 1, raf = null, idle = null, rebuildT = null, stops = [], dir = 1, zones = [], mode = "walk";
+    let pathEl, walkedEl, lut = [], total = 0, current = 0, target = 0, facing = 1, raf = null, idle = null, rebuildT = null, stops = [], dir = 1, zones = [], mode = "walk", holeRects = [];
 
     function build() {
       const W = document.documentElement.clientWidth;
@@ -86,7 +89,16 @@ export default function DesirePath() {
       const svg = document.createElementNS(SVGNS, "svg");
       svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
       svg.setAttribute("preserveAspectRatio", "none");
-      const mk = (cls, sw) => { const p = document.createElementNS(SVGNS, "path"); p.setAttribute("d", d); p.setAttribute("class", cls); if (sw) p.setAttribute("stroke-width", sw); svg.appendChild(p); return p; };
+      // The road fades out under text and comes back on the other side, instead of running through the words:
+      // soft page-colored patches sit between the road and any text that's directly on the page background.
+      const textEls = [...document.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(SOLID_PARENTS));
+      const textRects = textEls.map(el => el.getBoundingClientRect()).filter(r => r.width > 0 && r.height > 0);
+      holeRects = textRects.map(r => ({ l: r.left + window.scrollX - 4, t: r.top + window.scrollY - 4, r: r.right + window.scrollX + 4, b: r.bottom + window.scrollY + 4 }));
+      const pad = mobile ? 6 : 10;
+      covers.innerHTML = textRects.map(r => `<i style="left:${(r.left + window.scrollX - pad).toFixed(0)}px;top:${(r.top + window.scrollY - pad).toFixed(0)}px;width:${(r.width + pad * 2).toFixed(0)}px;height:${(r.height + pad * 2).toFixed(0)}px"></i>`).join("");
+      covers.style.height = H + "px";
+      const road = svg;
+      const mk = (cls, sw) => { const p = document.createElementNS(SVGNS, "path"); p.setAttribute("d", d); p.setAttribute("class", cls); if (sw) p.setAttribute("stroke-width", sw); road.appendChild(p); return p; };
       mk("path-band", mobile ? 18 : 30);
       pathEl = mk("path-dots", 3);
       walkedEl = mk("path-walked");
@@ -107,7 +119,9 @@ export default function DesirePath() {
         river.className = "river";
         river.setAttribute("aria-hidden", "true");
         const name = riverN++ % 2 === 0 ? "East River" : "Hudson River";
-        river.innerHTML = `<svg viewBox="0 ${top.toFixed(1)} ${W} ${r.height.toFixed(1)}" preserveAspectRatio="none"><path d="${d}" class="river-water" stroke-width="${mobile ? 46 : 84}"/><path d="${d}" class="river-waves"/><path d="${d}" class="river-waves river-waves--2"/></svg><span>${name}</span>`;
+        const secCovers = [...sec.querySelectorAll(TEXT_BLOCKS)].filter(el => !el.closest(".card, .river")).map(el => el.getBoundingClientRect()).filter(q => q.width > 0)
+          .map(q => `<i style="left:${(q.left - r.left - 10).toFixed(0)}px;top:${(q.top - r.top - 10).toFixed(0)}px;width:${(q.width + 20).toFixed(0)}px;height:${(q.height + 20).toFixed(0)}px"></i>`).join("");
+        river.innerHTML = `<svg viewBox="0 ${top.toFixed(1)} ${W} ${r.height.toFixed(1)}" preserveAspectRatio="none"><path d="${d}" class="river-water" stroke-width="${mobile ? 46 : 84}"/><path d="${d}" class="river-waves"/><path d="${d}" class="river-waves river-waves--2"/></svg><div class="text-covers text-covers--dark">${secCovers}</div><span>${name}</span>`;
         sec.prepend(river);
         // label near where the path enters the section
         let ly = top + 24, lx = W / 2;
@@ -172,6 +186,7 @@ export default function DesirePath() {
         const l = current - dir * (k + 1) * 15;
         if (l < 0 || l > total || mode !== "walk") { dot.style.opacity = "0"; return; }
         const q = pathEl.getPointAtLength(l);
+        if (holeRects.some(h => q.x > h.l && q.x < h.r && q.y > h.t && q.y < h.b)) { dot.style.opacity = "0"; return; }
         dot.style.opacity = String(0.75 - k * 0.11);
         dot.style.transform = `translate(${(q.x - 3).toFixed(1)}px, ${(q.y - 3).toFixed(1)}px)`;
       });
@@ -216,6 +231,7 @@ export default function DesirePath() {
   return (
     <>
       <div className="path-layer" ref={layerRef} aria-hidden="true" />
+      <div className="text-covers" ref={coversRef} aria-hidden="true" />
       <div className="footprints" ref={trailRef} aria-hidden="true">{[0, 1, 2, 3, 4, 5].map(i => <span key={i} />)}</div>
       <div className="walker" ref={walkerRef} aria-hidden="true">
         <svg viewBox="0 0 56 104" width="100%" height="100%" fill="none" overflow="visible">
