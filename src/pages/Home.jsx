@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <>
       <Hero eyebrow="Vertically Integrated Project · Fall 2026" line1="The city rewrites" line2="your defaults."
-        lede="Desire Path is a student research lab that uses tabletop role-playing games to help newcomers navigate New York — turning urban anxiety into shared stories, and shared stories into belonging.">
+        lede="Desire Path is an NYU Vertically Integrated Project (VIP) research team that uses tabletop role-playing games to help newcomers navigate New York — turning urban anxiety into shared stories, and shared stories into belonging.">
         <div className="btn-row"><a className="btn btn--primary" href="#contact">Join the VIP</a><Link className="btn btn--secondary" to="/theory">Read our research</Link></div>
       </Hero>
 

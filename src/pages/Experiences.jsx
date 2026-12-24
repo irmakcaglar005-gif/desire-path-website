@@ -7,7 +7,7 @@ const AWARDS = [["2026", "Award", "[Award name]", "[Granting body] — one line 
 export default function Experiences() {
   return (
     <>
-      <Hero eyebrow="Experiences & awards" line1="Where the path" line2="has taken us." lede="Play sessions, research milestones, presentations and recognition — a running log of the lab’s journey." />
+      <Hero eyebrow="Experiences & awards" line1="Where the path" line2="has taken us." lede="Play sessions, research milestones, presentations and recognition — a running log of the team’s journey." />
 
       <section className="section"><div className="wrap">
         <SectionHead eyebrow="Our journey" title="Stations so far." />

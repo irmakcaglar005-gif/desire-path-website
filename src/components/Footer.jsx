@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="top">
           <div className="stack" style={{ gap: 16 }}>
             <Link className="brand" to="/"><Logo /><span className="word">DESIRE PATH</span></Link>
-            <p className="soft">Psychogeographic play for urban belonging.<br />A Vertically Integrated Project (VIP) research lab at NYU.</p>
+            <p className="soft">Psychogeographic play for urban belonging.<br />A Vertically Integrated Project (VIP) research team at NYU.</p>
           </div>
           <div><span className="label">Explore</span><ul>{PAGES.slice(1).map(p => <li key={p.to}><Link to={p.to}>{p.label}</Link></li>)}</ul></div>
           <div><span className="label">Get involved</span><ul>{["Join next semester", "Play-test a session", "Partner with us", "Contact form"].map(t => <li key={t}><a href="#contact">{t}</a></li>)}</ul></div>

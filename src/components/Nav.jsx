@@ -43,7 +43,7 @@ export default function Nav() {
       <header className={`site-nav${scrolled ? " is-scrolled" : ""}`}>
         <div className="inner">
           <Link className="brand" to="/" aria-label="Desire Path home">
-            <Logo /><span className="word">DESIRE PATH</span><span className="tag">VIP LAB</span>
+            <Logo /><span className="word">DESIRE PATH</span><span className="tag">VIP TEAM</span>
           </Link>
           <nav aria-label="Main">
             <ul className="nav-links">

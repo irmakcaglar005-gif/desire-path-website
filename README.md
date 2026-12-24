@@ -1,6 +1,6 @@
 # Desire Path VIP — website (React)
 
-The public website for **Desire Path**, a Vertically Integrated Project (VIP) research lab at NYU that uses tabletop role-playing games to help newcomers find belonging in New York.
+The public website for **Desire Path**, a Vertically Integrated Project (VIP) research team at NYU that uses tabletop role-playing games to help newcomers find belonging in New York.
 
 Built with **React 18 + Vite + React Router** from the team's high-fidelity Figma prototype. Live at **https://irmakcaglar005-gif.github.io/desire-path-website/** once GitHub Pages is turned on (see below).
 
