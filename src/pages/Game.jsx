@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Hero, SectionHead, Chips, Board, Card, SessionZero } from "../components/Ui.jsx";
 import DeckIcon from "../components/DeckIcon.jsx";
+import ScenarioDraw from "../components/ScenarioDraw.jsx";
 import { DECKS, STEPS } from "../data/content.js";
 
 const FORMATS = [["Card deck photo", "Prototype", "Card game", "The first deck of scenario cards, used with the Spring 2026 cohort."], ["board", "Current prototype", "Board game", "A multiplayer NYC board with five life zones, Power Up, Power Down and Switch spaces."], ["App screens — later", "Phase 3 · Planned", "Digital", "A cross-platform version to bring Desire Path to more campuses."]];
@@ -58,6 +59,8 @@ export default function Game() {
           </div>
         </div>
       </div></section>
+
+      <ScenarioDraw />
 
       <section className="section section--tight"><div className="wrap grid g2">
         <Card label="Traits" title="Points for how you respond." titleClass="h3"><p className="muted">Each response raises or lowers Empathy, Knowledge, Hope, Hustle or Power. Resource cards like a subway map or health insurance double your points when you work them into your story.</p></Card>

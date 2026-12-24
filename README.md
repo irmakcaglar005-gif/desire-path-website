@@ -59,6 +59,11 @@ public/
 
 To add or reorder landmarks, edit `src/data/landmarks.js` (each one is a small SVG drawing on a 120 × 160 canvas).
 
+## Interactive extras
+
+- **NYC quiz** (Home page, `src/components/NycQuiz.jsx`): 5 questions per round, rated out of 5. Questions come from a bank of 36 in `src/data/quiz.js`; each browser works through the bank before any question repeats, and answer options are shuffled every time. Add questions to the list to make it longer.
+- **Draw a card** (Game page, `src/components/ScenarioDraw.jsx`): visitors draw one of the team's 89 scenarios from *Potential Scenarios.xlsx* (`src/data/scenarios.json`), pick a response and see its trait changes. To update the scenarios, re-export the spreadsheet into that JSON file.
+
 ## Responsive
 
 - **Mobile** (< 640px): compact nav with menu button, one column, people in two columns.

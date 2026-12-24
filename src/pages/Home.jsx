@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Hero, SectionHead, Card } from "../components/Ui.jsx";
 import { TEAMS, PHASES, QUOTES } from "../data/content.js";
+import NycQuiz from "../components/NycQuiz.jsx";
 
 const STATS = [["20", "students in our first longitudinal cohort"], ["3", "core breakthroughs from Spring 2026 data"], ["4", "student teams building the project"], ["1", "goal: a normalizing pathway to belonging"]];
 const PILLARS = [["01", "Exploration", "Navigate NYC-inspired settings — subway platforms, bodegas, apartment hunts — inside a safe, imaginative container."], ["02", "Role-play", "Rehearse social scripts and boundaries through a character proxy, with no real-world stakes."], ["03", "Conflict", "Resolve tension with dice and strategy, turning choice paralysis into collaborative problem-solving."]];
@@ -29,6 +30,8 @@ export default function Home() {
         </div>
         <div className="grid g3">{PILLARS.map(([n, t, d]) => <Card key={t} label={n} title={t} titleClass="h3"><p className="muted">{d}</p></Card>)}</div>
       </div></section>
+
+      <NycQuiz />
 
       <section className="section"><div className="wrap">
         <SectionHead eyebrow="Our teams" title="Four teams, one path." side="Every member joins a team — and every team feeds the research." />

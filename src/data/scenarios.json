@@ -1,0 +1,5856 @@
+[
+{
+"id": 0,
+"scenario": "The person you like has finally asked you out. You’re walking around Prospect Heights, but you can’t find a place to sit. Finally, you spot a kids’ playground and decide to sit inside one of the domes that’s part of the play structure. Suddenly, a little kid climbs in between you and smiles, then stays seated right in the middle. What do you do?",
+"moves": {
+"Fight": "You firmly tell the kid that this is not the right place for them to sit and ask them to leave so you can continue your conversation",
+"Flee": "You laugh awkwardly and suggest moving somewhere else. Leave the playground to find another place to sit",
+"Fawn": "You smile and talk to the kid kindly and gently encouraging them to go back to playing elsewhere",
+"Freeze": "You feel awkward and don’t know what to do, so you stay quiet while the kid continues sitting between you and your date",
+"Flop": "You accept the situation and try to continue the conversation with your date despite the kid sitting between you"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -2
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Freeze": [],
+"Flop": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 1,
+"scenario": "You order your Jasper Kane meal ahead of time because you have a lot of classes in a row, and you're super hungry. As soon as the GrubHub app says that your food is ready, you go to pick it up, but you realize that your order isn't there.",
+"moves": {
+"Fight": "You go up to the counter and firmly tell the staff member that your order is marked as ready but is missing, and ask them to fix it right away.",
+"Flee": "You feel frustrated and decide it’s not worth dealing with. You leave Jasper Kane and plan to grab a snack somewhere else between classes.",
+"Fawn": "You politely explain the situation, reassuring the staff that it’s totally okay and asking nicely if they could help you look into what happened to your order.",
+"Freeze": "You stand near the pickup area, repeatedly checking your phone and the shelves, unsure whether to say something or wait longer.",
+"Flop": "You sigh and accept that the order might be gone. You hang around hoping it turns up, even though you’re getting hungrier and more stressed about time."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 2,
+"scenario": "You go to Smorgasburg in Williamsburg with your classmates. Everything looks amazing… and also terrifyingly expensive. You start calculating in your head how broke you’ll be if you buy anything. You barely know this group, and you really want to seem cool and make friends. What do you do?",
+"moves": {
+"Fight": "You openly joke about how expensive everything is and say you’re not about to drop $18 on a snack, making it clear you’re choosing not to buy anything.",
+"Flee": "You claim you’re not that hungry anyway and drift away from the group to wander Smorgasburg on your own.",
+"Fawn": "You enthusiastically follow the group’s lead, agreeing to try something and downplaying the cost, even though you’re stressed about the money.",
+"Freeze": "You linger quietly while everyone else orders, overthinking what you should do and missing the moment to jump in either way.",
+"Flop": "You give in and buy something expensive you don’t really want, hoping it helps you feel included."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 3,
+"scenario": "Your friend is performing at a stand up comedy open mic, and they very obviously have food stuck in their teeth, but it's clear they have no idea. What do you do?",
+"moves": {
+"Fight": "You quickly get their attention from the crowd and clearly gesture or mouth at them that they have something in their teeth, even though it might disrupt the flow of the set.",
+"Flee": "You look away and focus on your phone or the stage lights, deciding it’s not your problem to handle right now.",
+"Fawn": "You try to subtly signal to them with exaggerated smiling or face‑touching, hoping they’ll understand without feeling embarrassed.",
+"Freeze": "You notice it immediately, panic internally, and do nothing—sitting through the whole set cringing in silence.",
+"Flop": "You accept that the moment is out of your control and keep watching the set, telling yourself it’s probably not that noticeable."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 4,
+"scenario": "You're walking to a class in which attendance is necessary, and you see someone who you vaguely know on your way. This person starts talking passionately about something going on in one of their classes. It's interesting, but you're becoming late to your class, and they won't stop talking.",
+"moves": {
+"Fight": "You interrupt them politely but firmly, saying you really need to get going to class and clearly end the conversation.",
+"Flee": "You make an excuse about being late and physically walk away mid-conversation to head to class.",
+"Fawn": "You keep listening and engaging, asking questions and showing enthusiasm, even though you’re stressed about being late.",
+"Freeze": "You nod along and let them keep talking, internally panicking while failing to exit the conversation.",
+"Flop": "You accept that you’re going to be late and stay present in the conversation, trying to enjoy it despite the consequences."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 5,
+"scenario": "You're walking near Washington Square Park between classes when someone with a clipboard approaches you, compliments your shoes, and asks you to sign a petition. While you're reading it, a second person starts trying to put a CD in your hand and says you owe them $10.",
+"moves": {
+"Fight": "You firmly say no to both people, return the clipboard, refuse the CD, and clearly tell them to back off so you can keep walking.",
+"Flee": "You abruptly stop engaging altogether, step away from both people, and walk off quickly without explaining.",
+"Fawn": "You apologize, politely decline, and try to reassure them while gently handing everything back, hoping to exit without conflict.",
+"Freeze": "You feel overwhelmed and stuck, holding the clipboard while the CD hovers inches from your hand, unsure how to respond.",
+"Flop": "You take the CD to get the interaction over with, even though you know you don’t want it and resent the situation."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 6,
+"scenario": "You're studying at Bobst Library and step away from your laptop to use the restroom. When you come back, someone has moved your things to the side and taken your spot, claiming there was no one there.",
+"moves": {
+"Fight": "You firmly tell them the seat was yours, point to your belongings, and ask them to move so you can take your spot back.",
+"Flee": "You decide it’s not worth the confrontation, gather your things, and leave to find another place to study.",
+"Fawn": "You politely explain that you were sitting there and try to resolve it gently, reassuring them that it’s okay and asking if they might move.",
+"Freeze": "You stand there awkwardly, unsure how to respond, while the person stays seated and the moment drags on.",
+"Flop": "You accept their explanation, quietly take your things, and stay at a nearby table or look for another seat, even though you feel frustrated."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 7,
+"scenario": "You're ordering at a deli near campus and the cashier adds a tip to your order without asking. You notice it on the screen after you've already tapped your card.",
+"moves": {
+"Fight": "You point out that a tip was added without your consent and ask the cashier to remove it or refund it.",
+"Flee": "You decide it’s not worth the confrontation, take your food, and leave without saying anything.",
+"Fawn": "You politely mention that you didn’t realize a tip was being added and gently ask if that’s standard, trying not to sound accusatory.",
+"Freeze": "You hesitate, stare at the screen for a moment, and say nothing, unsure how to bring it up after the payment has gone through.",
+"Flop": "You accept the extra charge and move on, telling yourself it’s not a big deal even though it bothers you."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 8,
+"scenario": "You're walking through Washington Square Park at night and a stranger approaches asking for directions. While you're helping, you feel someone brush against your bag from behind.",
+"moves": {
+"Fight": "You immediately stop talking, turn around, secure your bag, and firmly tell both people to back off before continuing on your way.",
+"Flee": "You cut the interaction short, grab your bag, and quickly walk away without finishing the directions.",
+"Fawn": "You keep giving directions while subtly pulling your bag closer and trying to stay calm so the situation doesn’t escalate.",
+"Freeze": "You feel a spike of fear and confusion, unsure if anything actually happened, and you don’t react in the moment.",
+"Flop": "You tell yourself it was probably an accident and continue walking, even though you feel uneasy and keep thinking about your bag afterward."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 9,
+"scenario": "A rideshare driver picks you up near campus but starts driving in a direction that doesn't match the route on your app. When you mention it, they wave you off and say they know a shortcut.",
+"moves": {
+"Fight": "You firmly tell the driver you want them to follow the route shown in the app and insist they turn around or stick to it.",
+"Flee": "You ask the driver to pull over so you can end the ride early and get out as soon as possible.",
+"Fawn": "You respond casually, saying okay while closely watching the map and trying to stay friendly so the situation doesn’t feel tense.",
+"Freeze": "You feel uneasy but say nothing, staring at the route on your phone and hoping the driver actually knows what they’re doing.",
+"Flop": "You decide to trust the driver and put your phone away, telling yourself you’re probably overthinking it."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 10,
+"scenario": "You're at a bodega grabbing a chopped cheese before class. The person in front of you is taking a long time, and a regular who seems to know the staff cuts right in front of you, makes their order, and the cashier helps them first.",
+"moves": {
+"Fight": "You speak up and point out that you were already waiting, directly asking the cashier to take your order next.",
+"Flee": "You decide it’s not worth the hassle, leave the bodega, and plan to grab food somewhere else—or skip eating altogether.",
+"Fawn": "You laugh it off, step back, and let the regular go first, trying to stay on the cashier’s good side.",
+"Freeze": "You stand there silently as the interaction happens, feeling annoyed but unsure whether saying something would make things worse.",
+"Flop": "You accept the situation and wait for the regular’s order to be finished, even though you’re now stressed about time and feel resentful."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 11,
+"scenario": "You're sitting on a bench in Washington Square Park eating lunch when a pigeon lands on your food. A nearby group starts laughing and filming you.",
+"moves": {
+"Fight": "You shoo the pigeon away aggressively and loudly tell the group to stop filming, clearly expressing that it’s not okay.",
+"Flee": "You grab your things and leave the bench immediately, abandoning your food to get away from the attention.",
+"Fawn": "You laugh along with the group, making a joke about the situation and trying to play it off like it doesn’t bother you.",
+"Freeze": "You sit completely still, stunned and embarrassed, unsure how to react while the pigeon and the attention linger.",
+"Flop": "You accept that the moment is ruined, push the food aside, and stay seated, waiting for the pigeon and the group to lose interest."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 12,
+"scenario": "You’re waiting at West 4th when a crowded train arrives. As the doors slide open, a wave of passengers pushes outward. Suddenly, someone slams past you hard, stepping on your shoe. They don’t look back. They just keep walking as if you weren’t there. The platform noise swells. The warning chime starts. You have to choose what you do next.",
+"moves": {
+"Fight": "You turn toward them and call out, confronting them for stepping on you and demanding acknowledgment before the train doors close.",
+"Flee": "You focus on getting onto the train as quickly as possible, letting the incident go so you don’t miss it.",
+"Fawn": "You brush it off, mutter “it’s fine,” and adjust yourself, prioritizing keeping the situation calm and non‑confrontational.",
+"Freeze": "You stand there stunned for a moment, replaying what just happened as the crowd continues moving around you.",
+"Flop": "You sigh, accept that this is just how rush hour is, and quietly continue with your commute despite feeling shaken."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flop": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 13,
+"scenario": "You're in a crowded coffee shop near campus with your laptop, working on a deadline. Someone asks if they can share your table. You say yes, and they proceed to take a loud video call without headphones.",
+"moves": {
+"Fight": "Ask them firmly to stop or lower volume",
+"Flee": "Pack up and move to another spot",
+"Fawn": "Smile and tolerate it, maybe accommodate them",
+"Freeze": "Do nothing and stay distracted",
+"Comply": "Put on headphones or adjust your own behaviour to cope"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 14,
+"scenario": "You're biking on a Citi Bike down a bike lane near the East Village when a delivery truck is parked in the lane, forcing you into traffic. Cars are honking at you.",
+"moves": {
+"Fight": "Yell or confront the driver while navigating around",
+"Flee": "Slow down and carefully merge into traffic then continue",
+"Fawn": "Gesture apologetically to drivers and try to appease them",
+"Freeze": "Stop in the lane",
+"Comply": "Get off the bike and walk it around the truck"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 15,
+"scenario": "You're leaving an NYU building late at night and realize your phone is dead. You need to get back to your dorm but aren't sure of the exact route, and the streets are mostly empty.",
+"moves": {
+"Fight": "Approach a stranger or guard assertively for directions",
+"Flee": "Quickly start walking in a guessed direction to find familiar streets",
+"Fawn": "Politely ask someone nearby for help",
+"Freeze": "Stay put, unsure what to do",
+"Comply": "Follow street signs / campus paths cautiously"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 16,
+"scenario": "You're on the F train heading to class at Brooklyn's Tandon campus. A person sitting across from you appears to fall asleep and slowly starts leaning onto your shoulder. They seem exhausted.",
+"moves": {
+"Fight": "Firmly move away or tell them to sit upright",
+"Flee": "Get up and switch seats",
+"Fawn": "Let them rest on your shoulder, try not to disturb them",
+"Freeze": "Stay still, unsure what to do",
+"Comply": "Gently shift or adjust your position without confronting them"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 17,
+"scenario": "You swipe your OMNY card at the turnstile and it doesn't go through. You try again — declined. There's a long line forming behind you and people are visibly annoyed. You know you loaded money this morning.",
+"moves": {
+"Fight": "Argue with the situation or staff, insist it should work",
+"Flee": "Step aside quickly to let others pass and figure it out after",
+"Fawn": "Apologize to people behind you and try again nervously",
+"Freeze": "Keep retrying the card while holding up the line",
+"Comply": "Use another method like Apple Pay or buy a new ride"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 18,
+"scenario": "You're sitting on the F train reading for class when a group boards and starts an aggressive sales pitch for candy bars, saying they're raising money for their basketball team. One of them stands directly in front of you, holding a box out and waiting.",
+"moves": {
+"Fight": "Firmly say no or set a boundary",
+"Flee": "Avoid eye contact, move seats or switch cars",
+"Fawn": "Buy something to avoid discomfort",
+"Freeze": "Stay still, don’t know how to respond",
+"Comply": "Politely decline and continue reading"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 19,
+"scenario": "You're on a nearly empty late-night Q train back to your dorm near Union Square. A person at the far end of the car starts walking toward you, asking if you have a phone charger. Something about the situation feels off.",
+"moves": {
+"Fight": "Firmly say no and create distance",
+"Flee": "Move to another car or closer to other riders",
+"Fawn": "Respond politely, engage briefly to avoid tension",
+"Freeze": "Stay still, unsure how to react",
+"Comply": "Quickly say you don’t have one and disengage"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 20,
+"scenario": "You're riding the 6 train uptown when you notice a small child, maybe 4 or 5 years old, standing alone near the doors. They look confused and slightly tearful. No adult nearby seems to be with them.",
+"moves": {
+"Fight": "Loudly call out to the car asking whose child it is",
+"Flee": "Move away, assume someone else will handle it",
+"Fawn": "Gently talk to the child, comfort them",
+"Freeze": "Notice but do nothing",
+"Comply": "Alert conductor or MTA staff at next stop"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Empathy",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 21,
+"scenario": "The subway doors are closing and you see someone sprinting toward the train. You're standing right next to the door and could hold it open, but the conductor is already announcing \"stand clear.\"",
+"moves": {
+"Fight": "Hold the doors open despite the announcement",
+"Flee": "Step away from the doors and let them close",
+"Fawn": "Hesitate and gesture apologetically to the runner",
+"Freeze": "Do nothing, caught in the moment",
+"Comply": "Follow instructions and stay clear of the doors"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 22,
+"scenario": "You're on the A train and someone sitting near you is eating something with an extremely strong smell. It's making you feel nauseous, but they seem to be minding their own business.",
+"moves": {
+"Fight": "Ask them directly to stop or move",
+"Flee": "Move to another seat or car",
+"Fawn": "Try to ignore it, maybe smile or avoid reacting",
+"Freeze": "Stay there feeling uncomfortable, do nothing",
+"Comply": "Adjust your own behavior like covering your nose or putting on a mask"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 23,
+"scenario": "A person on your subway car is having a very loud, very personal phone argument. Everyone is visibly uncomfortable. They make eye contact with you and say, \"What are you looking at?\"",
+"moves": {
+"Fight": "Respond back or confront them",
+"Flee": "Look away and move to another part of the car",
+"Fawn": "Apologize or try to de-escalate",
+"Freeze": "Stay silent",
+"Comply": "Break eye contact and disengage calmly"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 24,
+"scenario": "You witness someone jump the turnstile right in front of a transit officer. The officer turns to you and asks, \"Did you see what that person looked like?\"",
+"moves": {
+"Fight": "Clearly describe the person and what you saw",
+"Flee": "Say you didn’t see anything and disengage",
+"Fawn": "Give a vague or uncertain answer to avoid involvement",
+"Freeze": "Hesitate and struggle to respond",
+"Comply": "Honestly share what you noticed in a neutral way"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 25,
+"scenario": "You're on the platform and your train is approaching. A tourist family with huge suitcases is blocking the spot right where the doors will open and doesn't seem aware of subway etiquette.",
+"moves": {
+"Fight": "Firmly tell them to move or stand aside",
+"Flee": "Walk to another door or part of the platform",
+"Fawn": "Smile and gently suggest where to stand",
+"Freeze": "Stay stuck behind them as the train arrives",
+"Comply": "Wait and board after them without saying anything"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 26,
+"scenario": "The weather is really nice, so you decide to run in prospect park. While you're on the track, you see someone running in the incorrect direction. When they approach where you are, they pass to closely to you, and you trip and fall.",
+"moves": {
+"Fight": "Confront the runner about going the wrong direction",
+"Flee": "Get up quickly and move away without engaging",
+"Fawn": "Say it’s okay and downplay it to avoid tension",
+"Freeze": "Stay on the ground, shocked and don’t know what to do",
+"Comply": "Check yourself, adjust, and continue running cautiously)"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 27,
+"scenario": "Your crush has finally asked you out. You’re outside a crowded bar near campus, a little tipsy, and things get heated fast. You’re mid-makeout when someone walking by yells, “Get a room!” What do you do?",
+"moves": {
+"Fight": "Snap back at the person or defend yourself",
+"Flee": "Laugh it off and move somewhere more private",
+"Fawn": "Apologize or feel embarrassed, tone things down",
+"Freeze": "Stop suddenly, unsure how to react",
+"Comply": "Take the hint and relocate / slow down"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 28,
+"scenario": "You find a wallet on the ground near Union Square with $300 cash, credit cards, and an ID. The address on the ID is in Queens, over an hour away.",
+"moves": {
+"Fight": "You commute to the person's house to return it",
+"Flee": "You take the money and continue on with your day not informing the police",
+"Fawn": "Take it to the police to avoid interaction with the person",
+"Freeze": "Continue looking at the wallet until someone picks it up or reports it",
+"Comply": "Keep walking to your destination"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 29,
+"scenario": "You see someone drop a $20 bill on the sidewalk and keep walking. They're about half a block ahead and moving fast. The person behind you noticed too and is reaching for it.",
+"moves": {
+"Fight": "You grab the $20 bill from the person and give it back to the person who dropped it",
+"Flee": "Walk away without saying anything",
+"Fawn": "Tell the person they should probably give it back but do not push further",
+"Freeze": "Shocked and do not know what to do",
+"Comply": "Stare at the person reaching for it and do not say anything"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 30,
+"scenario": "A street artist spends 20 minutes drawing a beautiful portrait of you near Central Park without you asking. When it's done, they hand it to you and say it's $50. You never agreed to pay for it.",
+"moves": {
+"Fight": "You refused to pay and argue with the artist that you did not consent them to draw you.",
+"Flee": "You walk away without paying",
+"Fawn": "You compliment the artist about how good the drawing is and offer to buy it for $15",
+"Freeze": "You stood there, pretending like you don't understand what he's talking about",
+"Comply": "You decided to pay for the $50 and end this drama."
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 31,
+"scenario": "You wake up with a terrible toothache on a Saturday. You don't have a dentist in the city, your student insurance is confusing, and the pain is getting worse by the hour.",
+"moves": {
+"Fight": "You go to the emergency center first, show them your student insurance, let them figure out",
+"Flee": "You go to the ER, thinking whatever, even if there's no insurance, I'm gonna have to check this",
+"Fawn": "You go to the ER, crying and showing you're really painful, hoping the doctors will help you check out and figure out the insurance later",
+"Freeze": "You don't do anything, you lay on your bed in pain",
+"Comply": "You decided to eat Tylenol and just wait for it to slowly recover"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 2
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 32,
+"scenario": "You develop a bad allergic reaction after trying a new food from a street vendor. Your throat feels tight and you're alone on a busy sidewalk.",
+"moves": {
+"Fight": "Go to the nearest person and ask for help",
+"Flee": "Walk to the nearest hospital hoping to find one before the reaction sets in",
+"Fawn": "Try to relax and think about what you should do , calmly go to a vendor and ask for help",
+"Freeze": "You don't know what to do and stand there while having the allergic reaction",
+"Comply": "You decided to just drink water and see if it keeps getting worse"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 33,
+"scenario": "You've been feeling overwhelmed, lonely, and disconnected since moving to the city. A friend invites you out but you haven't left your apartment in four days and the idea of getting dressed sounds exhausting.",
+"moves": {
+"Fight": "You fight the urge and get ready to go out either way",
+"Flee": "You decide to text them that you are not going",
+"Fawn": "You tell them not today but maybe another time",
+"Freeze": "You don't know what to do and do not text them until after the hangout",
+"Comply": "You decided to go either way without making a fuss about it"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 34,
+"scenario": "You're out running near the Hudson River and twist your ankle badly. You can barely walk. Your phone is back at your apartment and the nearest person is a jogger with headphones on who hasn't noticed you.",
+"moves": {
+"Fight": "You make big noise and big gesture to try to let the jogger notice you and help you",
+"Flee": "You tried to stand up by yourself and walk a little big to see if you can encounter more people",
+"Fawn": "You lay down on the ground, showing a very painful face, wait til someone come rescue you",
+"Freeze": "You sit there, hoping the jogger will eventually notice you",
+"Comply": "You walk towards the direction back to your apartment slowly even it hurts really bad"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 2
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 35,
+"scenario": "You're walking through SoHo and someone stops you to say you have an amazing look and they're a talent scout. They hand you a card and ask you to come to a \"casting\" at an address nearby.",
+"moves": {
+"Fight": "You say you are not interested and give the card back",
+"Flee": "You ignore them and keep walking",
+"Fawn": "You simply give him an excuse as to why you aren't available at the moment but maybe another time",
+"Freeze": "You stop and just stare at him unable what to say",
+"Comply": "You take the card and simply do not give him a call nor walk to the address"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 36,
+"scenario": "You're sitting on a bench in Tompkins Square Park eating lunch. A rat runs across your foot. The people next to you barely react.",
+"moves": {
+"Fight": "You get up from the bench in order to scare the rat away",
+"Flee": "You get up and run away from the rat and find a different bench to sit on",
+"Fawn": "You simply ignore the rat",
+"Freeze": "You stare at the rat unable to move and you don't know what to do",
+"Comply": "You continue eating lunch and give the rat a piece"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 37,
+"scenario": "You're walking down a sidewalk and someone is walking a very large, aggressive-looking dog without a leash. The dog starts running toward you.",
+"moves": {
+"Fight": "You kick the dog away and continue walking",
+"Flee": "You run the other way of the street",
+"Fawn": "You attempt to bend down and see if the dog is just friendly",
+"Freeze": "You stand there, not knowing what to do",
+"Comply": "You cross to the other side of the street"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 38,
+"scenario": "A tourist stops you asking for directions to the Statue of Liberty. You have a vague idea but aren't totally sure. They seem desperate and are holding a map in a language you don't read.",
+"moves": {
+"Fight": "Try to use google translate and use your phone to assure you are giving them the right direction to the Statue of Liberty",
+"Flee": "Apologize and try to tell them you do not understand and walk away",
+"Fawn": "Tell them to ask somebody else who might understand them better",
+"Freeze": "Stand there and do not respond to them and just nod",
+"Comply": "Tell them the directions even though you aren't 100% sure it is correct"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 39,
+"scenario": "You're walking near Herald Square and a group of people dressed as cartoon characters want to take a photo with you. After the photo, they aggressively demand a $20 tip.",
+"moves": {
+"Fight": "You yell at them saying you are not going to tip them and proceed to wallk away ignoring them",
+"Flee": "You run away from the group of people without paying",
+"Fawn": "You give them half of the money and say that is all you have right now",
+"Freeze": "You stand there not knowing what to say and hope they stop asking and go away",
+"Comply": "You give them the $20 dollar tip and leave"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 40,
+"scenario": "Someone on the street asks to borrow your phone to make a quick call because theirs died. They seem genuinely upset but you're wary about handing your phone to a stranger.",
+"moves": {
+"Fight": "Tell them no and continue walking",
+"Flee": "You ignore them and continue walking hoping they do not run up to you",
+"Fawn": "Lie to them that your phone ran out of battery but that you hope they find a phone to use",
+"Freeze": "Stand there unable what to say, whether to lie or not",
+"Comply": "You give them the phone but you are keen as to what they are doing"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 41,
+"scenario": "You're crossing a street in a crosswalk with the light in your favor. A cyclist blows through the red light and nearly hits you, then yells at you to watch where you're going.",
+"moves": {
+"Fight": "You yell back that he shouldn't have gone",
+"Flee": "You keep walking and don't say anything",
+"Fawn": "Apologize and keep walking across the street",
+"Freeze": "Stand there feeling shocked that you almost got hit",
+"Comply": "Look confused but keep walking"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 42,
+"scenario": "You witness a car sideswipe a parked vehicle and drive away. The owner of the parked car isn't around but you caught the license plate number.",
+"moves": {
+"Fight": "You actively try to find the person who's car was hit in order to tell them the news",
+"Flee": "You act like nothing happened and you walk away not involving yourself",
+"Fawn": "You please the people by making a video about how you caught his license plate and got him arrested",
+"Freeze": "You look around to see if anyone else saw it and could call the police",
+"Comply": "You call the police and give them the license plate and leave it at that"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 43,
+"scenario": "You're at a vintage shop in SoHo and find a jacket you love. The price tag says $45 but at the register they say it's actually $120 and the tag was wrong. There's a line behind you.",
+"moves": {
+"Fight": "Argue with the worker, asking for at least half of the price since you lined up for 30 min",
+"Flee": "You walk away without buying it",
+"Fawn": "You pleased the worker to give you the $45 price because you really like them",
+"Freeze": "You stood them, debating if you should get it",
+"Comply": "You pay whatever that price it because you really like them"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 44,
+"scenario": "A person on the street approaches you selling what they claim are brand-name sunglasses at a huge discount. They look real and the price is tempting. A friend behind you is shaking their head.",
+"moves": {
+"Fight": "You challenge the seller or call out that it might be fake",
+"Flee": "You ignore them and keep walking",
+"Fawn": "You engage politely, maybe show interest but don’t buy",
+"Freeze": "You hesitate, unsure whether to trust them or not",
+"Comply": "You buy the sunglasses"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 45,
+"scenario": "You're at a small grocery store and the cashier doesn't give you a receipt. Later you check your bank and realize you were charged double.",
+"moves": {
+"Fight": "You go back to the store and firmly question the charge",
+"Flee": "You decide not to go back and accept the loss",
+"Fawn": "You politely explain the situation and ask for help",
+"Freeze": "You hesitate and delay taking action",
+"Comply": "You contact your bank and file a dispute instead"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 46,
+"scenario": "You sign up for a gym near campus with a \"free first month\" promotion. A month later your card gets charged $89 and when you try to cancel, they say you signed a one-year contract.",
+"moves": {
+"Fight": "You confront the gym staff and argue that the terms were misleading",
+"Flee": "You ignore it and keep paying to avoid the hassle",
+"Fawn": "You politely explain your situation and ask if they can make an exception",
+"Freeze": "You feel stuck and delay taking action",
+"Comply": "You review the contract and contact your bank or file a formal dispute"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 47,
+"scenario": "A taxi driver takes you from the Lower East Side to Williamsburg. The ride takes twice as long as it should because they went a strange route. The meter shows $35 for what should have been a $12 ride.",
+"moves": {
+"Fight": "You confront the driver and question the route and fare",
+"Flee": "You pay and leave without saying anything",
+"Fawn": "You politely ask if there was traffic or a reason for the route",
+"Freeze": "You feel unsure and don’t react",
+"Comply": "You pay the fare but report the ride or dispute it afterward"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -2
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -2
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 48,
+"scenario": "You're at a bar near St. Marks Place and someone buys you a drink without asking. They bring it over and sit down next to you, clearly expecting a conversation. You're not interested.",
+"moves": {
+"Fight": "You tell them you aren't interested and you stand up to walk away",
+"Flee": "You say nothing and walk towards your group of friends",
+"Fawn": "You talk to him for a few minutes and then make up an excuse to leave",
+"Freeze": "You sit there not saying anything but you do not drink what he gave you",
+"Comply": "You drink the cup he gave you but let your friends know what's happening"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 49,
+"scenario": "You're out with friends in the Lower East Side and realize around midnight that your phone is at 2% and you don't know the address of where you're staying.",
+"moves": {
+"Fight": "You ask to borrow one of your friends phone and take a screenshot of the address to look up later",
+"Flee": "You look up the address on your phone and tell your friends you have to leave now because your phone is about to die",
+"Fawn": "You keep hanging out with your friends and deal with it later",
+"Freeze": "You look at your phone unable what to say to your friends at the moment",
+"Comply": "You hang out with your friends memorizing the address"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 50,
+"scenario": "You're at a friend's apartment party in Brooklyn. Someone you don't know lights up and starts smoking inside. The smell is bothering you and others, but no one is saying anything and it's not your apartment.",
+"moves": {
+"Fight": "Yell at him to go outside or stop smoking and that is is distrupting others",
+"Flee": "You grab your things and tell your friends your leaving",
+"Fawn": "You keep talking although the smell is bothering you",
+"Freeze": "You sit there looking around to see if anyone else is going to say something",
+"Comply": "You ask him calmly if he can take it outside"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 51,
+"scenario": "You go to a club in Meatpacking District. At the door, the bouncer tells your group that the guys have to pay a $40 cover but the girls get in free. Your friend group is split on whether to just pay it or leave.",
+"moves": {
+"Fight": "You challenge the bouncer about the pricing and push back on fairness",
+"Flee": "You and your group decide to leave and find another place",
+"Fawn": "You go along with it and encourage the group to just pay and get in",
+"Freeze": "You hesitate and let others decide while you stay silent",
+"Comply": "You pay the cover and go inside"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 52,
+"scenario": "You're at a rooftop bar and accidentally knock someone's drink over. They get angry and demand you buy them a new one. You look at the menu and their drink was $22.",
+"moves": {
+"Fight": "You push back and argue the price or responsibility",
+"Flee": "You apologize quickly and walk away from the situation",
+"Fawn": "You apologize and offer to buy them a new drink",
+"Freeze": "You hesitate, unsure how to respond",
+"Comply": "You buy the drink to resolve the situation"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 53,
+"scenario": "You meet someone at a social event who seems friendly but keeps pressuring you to come to a \"networking dinner\" that sounds increasingly like a pyramid scheme recruitment.",
+"moves": {
+"Fight": "You directly call out that it sounds like a pyramid scheme and refuse firmly",
+"Flee": "You make an excuse and leave the conversation",
+"Fawn": "You stay polite, show interest, but try to avoid committing",
+"Freeze": "You feel awkward and don’t know how to respond",
+"Comply": "You agree to attend the “networking dinner”"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 54,
+"scenario": "You sit down at a busy ramen shop in the East Village. The waiter brings your food and you realize it's not what you ordered. When you try to flag them down, they rush past you three times without stopping.",
+"moves": {
+"Fight": "You speak up loudly or stop the waiter to correct the order",
+"Flee": "You eat the dish anyway to avoid the hassle",
+"Fawn": "You wait patiently and try to politely get their attention",
+"Freeze": "You sit there unsure what to do while your food gets cold",
+"Comply": "You eat it now and plan to mention it when paying"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -2
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 55,
+"scenario": "You're at a restaurant with a group of friends. The bill comes and one person suggests splitting evenly, but you only had a salad and water while others ordered cocktails and steaks.",
+"moves": {
+"Fight": "You speak up and suggest paying only for what you ordered",
+"Flee": "You stay quiet and pay the equal split",
+"Fawn": "You lightly bring it up but go along if others disagree",
+"Freeze": "You hesitate and let the group decide without saying anything",
+"Comply": "You agree to split evenly without questioning"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -2
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 56,
+"scenario": "A food cart vendor gives you the wrong change — $5 less than what you should have gotten back. When you point it out, they shake their head and insist the change is correct.",
+"moves": {
+"Fight": "You firmly insist and recount the change in front of the vendor",
+"Flee": "You decide it’s not worth it and walk away",
+"Fawn": "You politely explain again and ask them to double-check",
+"Freeze": "You feel unsure and don’t push further",
+"Comply": "You accept the loss and leave"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -2
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 57,
+"scenario": "You're trying a new street food for the first time from a vendor near Canal Street. After a few bites you find something in the food that definitely shouldn't be there.",
+"moves": {
+"Fight": "You confront the vendor and demand a refund or explanation",
+"Flee": "You throw the food away and leave without saying anything",
+"Fawn": "You politely mention it and ask if they can fix or replace it",
+"Freeze": "You feel shocked and stop eating without reacting",
+"Comply": "You pick it out and continue eating"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -2
+}
+]
+}
+},
+{
+"id": 58,
+"scenario": "You're at a sit-down restaurant and the waiter is extremely rude — rolling their eyes, slamming plates down, making sarcastic comments. The food is fine but the experience is uncomfortable. The check comes with a suggested 20% tip.",
+"moves": {
+"Fight": "You speak to the manager or leave feedback about the service and adjust the tip accordingly",
+"Flee": "You pay quickly and leave without addressing it",
+"Fawn": "You still tip well and try to stay polite despite the treatment",
+"Freeze": "You feel uncomfortable but don’t change anything",
+"Comply": "You follow the suggested tip and avoid conflict"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 59,
+"scenario": "You ordered delivery through an app. The driver calls and says they're outside, but when you go down they're nowhere to be found. The app marks the order as delivered and the driver stops responding.",
+"moves": {
+"Fight": "You contact the app support and report the issue, pushing for a refund",
+"Flee": "You give up and accept the loss",
+"Fawn": "You keep trying to call or message the driver politely",
+"Freeze": "You wait outside unsure what to do next",
+"Comply": "You reorder the food and deal with the issue later"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -2
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 60,
+"scenario": "Your upstairs neighbor plays loud bass-heavy music every night until 3am. You have an exam tomorrow. You've never spoken to them before and don't know what apartment they're in.",
+"moves": {
+"Fight": "You go upstairs and confront the neighbor about the noise",
+"Flee": "You leave your apartment to study somewhere else",
+"Fawn": "You try to politely ask around or leave a friendly note",
+"Freeze": "You stay in your room and try to ignore it",
+"Comply": "You use earplugs or headphones and adapt"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 61,
+"scenario": "You come home to your apartment and the hallway smells like gas. Your roommate isn't home and you're not sure if it's coming from your unit or a neighbor's.",
+"moves": {
+"Fight": "You knock on neighbors’ doors or call building management immediately to investigate",
+"Flee": "You leave the building right away to get to fresh air",
+"Fawn": "You ask neighbors calmly if they smell it too and what they think",
+"Freeze": "You stay in your apartment unsure what to do",
+"Comply": "You call emergency services or the gas company and follow safety instructions"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 62,
+"scenario": "Your landlord shows up unannounced while you're home and tries to enter your apartment saying they need to \"check something.\" They didn't give you any prior notice.",
+"moves": {
+"Fight": "You refuse entry and firmly state they must give proper notice",
+"Flee": "You leave the apartment to avoid confrontation",
+"Fawn": "You politely question them and try to delay entry",
+"Freeze": "You feel caught off guard and don’t react",
+"Comply": "You let them in without questioning"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 63,
+"scenario": "A package you've been waiting for shows up as \"delivered\" but it's nowhere to be found. You check the lobby and see your neighbor walking in with a box that looks exactly like yours.",
+"moves": {
+"Fight": "You confront your neighbor directly and ask about the package",
+"Flee": "You assume it’s gone and don’t say anything",
+"Fawn": "You politely ask if they might have received your package by mistake",
+"Freeze": "You hesitate and watch without acting",
+"Comply": "You report it to the building or delivery service and handle it indirectly"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 64,
+"scenario": "Your roommate's friend has been crashing on your couch for two weeks now. They eat your food, use your dishes, and leave them unwashed. Your roommate says it's temporary.",
+"moves": {
+"Fight": "You confront your roommate and set clear boundaries about the situation",
+"Flee": "You avoid the situation and spend less time at home",
+"Fawn": "You bring it up gently and try to be understanding",
+"Freeze": "You feel uncomfortable but don’t say anything",
+"Comply": "You tolerate it and adjust your habits around them"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -2
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 65,
+"scenario": "You wake up and find a cockroach crawling across your pillow. You've never dealt with bugs before. Your lease says pest control is the tenant's responsibility.",
+"moves": {
+"Fight": "You react immediately by killing the bug and taking action to deal with the issue",
+"Flee": "You leave the room or apartment and avoid dealing with it",
+"Fawn": "You ask your roommate or friends for help handling the situation",
+"Freeze": "You panic and don’t act",
+"Comply": "You accept it and try to ignore the problem"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 66,
+"scenario": "The heat in your apartment stops working in January. Your landlord says they'll send someone \"soon.\" It's been three days and the temperature inside is dropping below 50°F.",
+"moves": {
+"Fight": "You contact your landlord again and escalate firmly, possibly citing tenant rights",
+"Flee": "You leave to stay with a friend or spend time elsewhere",
+"Fawn": "You politely follow up and ask when it will be fixed",
+"Freeze": "You wait and hope it gets resolved without taking action",
+"Comply": "You buy space heaters or extra blankets and adapt"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 2
+},
+{
+"trait": "Knowledge",
+"delta": 2
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 2
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -2
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+},
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 67,
+"scenario": "You hear what sounds like a couple having a violent argument in the apartment next door. Something crashes loudly and then it goes quiet.",
+"moves": {
+"Fight": "Call building security/police immediately or knock firmly to intervene",
+"Flee": "Leave the area or avoid getting involved entirely",
+"Fawn": "Check in cautiously",
+"Freeze": "Stay still and listen without taking action",
+"Comply": "Assume it is not your place to intervene and do nothing"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 68,
+"scenario": "You're walking your dog, and your dog suddenly starts jumping on some random stranger.",
+"moves": {
+"Fight": "Sharply intervene and tell the stranger/dog situation to back off or assert control forcefully over your dog",
+"Flee": "Pull your dog away and quickly distance yourself from the stranger",
+"Fawn": "Apologize repeatedly and gently calm both your dog and the stranger",
+"Freeze": "Stand there briefly stunned while the situation unfolds",
+"Comply": "Let the interaction play out and wait for your dog to stop on its own"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 69,
+"scenario": "You’re in Times Square station when someone starts playing music in the subway. The performance catches your attention, so you stop to listen for a while. After finishing, the performer approaches you and says that since you listened, you have to give him money, and that you shouldn’t leave without paying.",
+"moves": {
+"Fight": "Tell them this is a public space. I was just standing there to rest. Im not paying",
+"Flee": "You run away to catch a subway so that he couldn't see you",
+"Fawn": "You compliment his music, tell him it's really good but you don't have cash.",
+"Freeze": "You stand there pretending like you don't understand",
+"Comply": "You give him $5 just not to cause a scene"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 70,
+"scenario": "You enter a crowded subway car during rush hour where there's almost no room to stand. A man is sitting on his phone, with his backpack on the seat next to him. What do you do?",
+"moves": {
+"Fight": "Directly tell the man to move his backpack",
+"Flee": "Ignore the situation and move further into the car or wait for another train",
+"Fawn": "Politely and softly ask to move his bag",
+"Freeze": "Stand there, internally debating",
+"Comply": "Stand and accept the inconvenience"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 71,
+"scenario": "Your phone falls on the floor and someone steps on it.",
+"moves": {
+"Fight": "Confront the person and demand accountability for stepping on your phone",
+"Flee": "Ignore it and focus on checking your phone or leaving",
+"Fawn": "Politely tell them what happened and ask if they can help or be careful",
+"Freeze": "Stand there in shock, unsure what to do",
+"Comply": "Accept the situation and deal with the damage yourself"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 72,
+"scenario": "You’re on a crowded subway during rush hour. The train suddenly stops between stations. The lights flicker and there is no announcement. People around you start getting nervous and whispering that something might be wrong",
+"moves": {
+"Fight": "Speak up loudly, demand answers, or try to alert/confront subway staff",
+"Flee": "Try to move to another car or prepare to exit as soon as possible",
+"Fawn": "Calmly reassure others and suggest staying patient while waiting for updates",
+"Freeze": "Stay quiet, do nothing, and wait without reacting",
+"Comply": "Accept the situation and follow the crowd’s behavior without question"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 73,
+"scenario": "Situation You are standing on a crowded subway platform late at night. Someone near you keeps bumping into you and muttering under their breath. The train is delayed. Core Traits POWER, HOPE",
+"moves": {
+"Fight": "Firmly tell them to stop bumping into you and create space",
+"Flee": "Move to a different spot on the platform away from them",
+"Fawn": "Politely acknowledge them and try to de-escalate with a calm tone",
+"Freeze": "Stay still, avoid eye contact, and do nothing",
+"Comply": "Tolerate the behavior and adjust yourself to avoid conflict"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 74,
+"scenario": "A man looking very sober, and possibly not an addict kept looking at you from time to time and mumbling something.",
+"moves": {
+"Fight": "Firmly ask what he wants or tell him to stop staring/mumbling",
+"Flee": "Move to a different part of the space or create distance",
+"Fawn": "Give a small polite acknowledgment to diffuse tension",
+"Freeze": "Avoid eye contact and pretend not to notice",
+"Comply": "Tolerate it and stay in place despite discomfort"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 75,
+"scenario": "You are taking the subway to meet up with your friend for her birthday party. You are wearing mini dress, sitting on the subway. Suddenly, you notice there's a guy in front of you, taking pictures of you. What will you do?",
+"moves": {
+"Fight": "Confront the person sitting in front of you and tell them to stop, it's making you and your group uncomfortable",
+"Flee": "You quickly stand up and move your seat",
+"Fawn": "You just let them watch you",
+"Freeze": "You just sit there because you're afraif if you stand up he's gonna do something to you",
+"Comply": "You cover your legs without making too big of a deal"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 76,
+"scenario": "You are on the subway train, comfortably sitting on the seat. There is one lady carrying her baby on her back, and selling snacks in Spanish.",
+"moves": {
+"Fight": "Tell her to stop selling or you will report her to subway staff",
+"Flee": "Ignore her and look away, put on your headphones",
+"Fawn": "Kindly acknowledge her and consider buying or responding politely",
+"Freeze": "Stay still, avoid interaction, unsure what to do",
+"Comply": "Give money or buy snacks without question"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 77,
+"scenario": "You pay for the subway and immediately realize that you're on the uptown platform instead of the downtown platform, and you can't switch sides without leaving fare control. You can see the station agent through the turnstyles.",
+"moves": {
+"Fight": "Argue with the station agent to let you through without paying again",
+"Flee": "Leave fare control and re-enter, accepting the extra cost",
+"Fawn": "Politely explain the mistake and ask if they can let you switch sides",
+"Freeze": "Stand there confused, unsure what to do",
+"Comply": "Accept the mistake and pay again without question"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 78,
+"scenario": "Your stop is next but you're stuck in the middle of a packed car and no one is moving.",
+"moves": {
+"Fight": "Loudly push through and demand people move so you can get off",
+"Flee": "Accept missing the stop and get off at the next one",
+"Fawn": "Politely but firmly say “excuse me, this is my stop” and move through",
+"Freeze": "Stay stuck, hesitate, and miss your chance to move",
+"Comply": "If I can leave, leave. If not just get down the next stop"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 79,
+"scenario": "You are on the E train from 34st-1 Herald Square to W 4th St. You are sitting and listening to music, when there is a guy suddenly hangs upside down from the handrail in front of you and starts performing. He is so close that he could kick you any second. (if FLEE, -1 hustle; if FREEZE & COMPLY, +1 empathy; if FIGHT, -2 power)",
+"moves": {
+"Fight": "Tell him to stop immediately or physically confront the situation to push back space",
+"Flee": "Move to another part of the train car to avoid being near him",
+"Fawn": "Politely ask him to be careful or move slightly because he’s too close",
+"Freeze": "Stay seated, watch it happen, unsure how to respond",
+"Comply": "Stay seated and accept the situation without reacting"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": -2
+},
+{
+"trait": "Empathy",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Power",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 80,
+"scenario": "1-After a long day, you are finally going home. Your bag was very heavy but, luckily, you found an empty seat. after two stops, an old lady got on the train and there are no empty seats. Noone else is offering their seat to that poor old lady, would you?",
+"moves": {
+"Fight": "Tell someone else to give up their seat",
+"Flee": "Look away and avoid engaging, staying seated or pretending not to notice",
+"Fawn": "Immediately stand up and offer your seat to the old lady politely",
+"Freeze": "Hesitate and stay seated, unsure whether to act",
+"Comply": "Keep sitting and assume someone else will help"
+},
+"cons": {
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Fight": [
+{
+"trait": "Power",
+"delta": -1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 81,
+"scenario": "1. You are standing in a crowded subway car during rush hour. The train suddenly stops between stations. A stranger near you starts loudly accusing you of stepping on their shoe and demands an apology.",
+"moves": {
+"Fight": "Argue back about what actually happened",
+"Flee": "Move away or ignore the accusation",
+"Fawn": "Apologize even if unsure and try to de-escalate",
+"Freeze": "Stay silent, unsure how to respond",
+"Comply": "Accept blame and apologize without contest"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 82,
+"scenario": "One of your favorite but niche celebrities is waiting at the same traffic light to cross as you. They are not particularly occupied with anything and nobody else seems to notice except for you",
+"moves": {
+"Fight": "Approach them directly and try to start a conversation or ask for a photo",
+"Flee": "Ignore them and cross or move away to avoid interaction",
+"Fawn": "Subtly acknowledge them with a smile or small respectful gesture without intruding",
+"Freeze": "Stay still, noticing them but doing nothing",
+"Comply": "Treat them like any other person and continue waiting without reacting"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 83,
+"scenario": "2- You are already late for your morning class. You take the subway to go Tandon, but the train stops and starts waiting at Hoyt Street. For some reason it is not moving, there has been an annoncement you could not understand. Would you wait in the train, now that you are 40 mins late or walk to Jay St in 10 min?",
+"moves": {
+"Fight": "Talk to the subway driver to ask for a clearer reason",
+"Flee": "Get off and walk to Jay St",
+"Fawn": "Wait a bit while checking information and coordinating calmly",
+"Freeze": "Stay on the train, stuck in uncertainty",
+"Comply": "Accept delay and remain seated until it moves"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": -1
+}
+]
+}
+},
+{
+"id": 84,
+"scenario": "3- You are in the silence area of DIbner Library 4th floor. There is a table of girls chatting very loudly. Would you warn them because you need to study for this midterm?",
+"moves": {
+"Fight": "Directly ask them to stop talking because they are distracting you",
+"Flee": "Move to another seat or floor to avoid conflict",
+"Fawn": "Politely ask them to lower their voices",
+"Freeze": "Stay and tolerate the noise without acting",
+"Comply": "Ignore them and continue studying despite distraction"
+},
+"cons": {
+"Flee": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Fight": [
+{
+"trait": "Hustle",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 85,
+"scenario": "2. You are rushing into an NYU building and a person right behind you is carrying two heavy coffee trays. You hold the door open for them, but then a stream of five more people start filing through the door you’re holding as if you’re a doorman. You’re already two minutes late for a quiz.",
+"moves": {
+"Fight": "Stop holding the door and push through to go inside",
+"Flee": "Let go and rush to class, ignoring others behind you",
+"Fawn": "Keep holding briefly, then politely excuse yourself and leave",
+"Freeze": "Continue holding while feeling stuck and delayed",
+"Comply": "Keep holding until everyone passes"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 86,
+"scenario": "3. It starts pouring rain while you're walking to the L train. You have a large umbrella, and a stranger walking in the same direction ducks under it without asking, saying, \"Mind if I hitch a ride to the corner?\" They are walking very close to you, and their wet shoulder is rubbing against yours.",
+"moves": {
+"Fight": "Tell them firmly to move out from under your umbrella",
+"Flee": "Speed up or change direction to avoid sharing space",
+"Fawn": "Allow them briefly but adjust space or engage politely",
+"Freeze": "Say nothing and continue walking uncomfortably",
+"Comply": "Fully allow them to walk under your umbrella"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Power",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 87,
+"scenario": "4. You go down to your apartment basement to do laundry. All the machines are full, but one has been finished for over 20 minutes. You decide to move the wet clothes to the top of the machine so you can start your load. Just as you have your hands on their damp socks, the owner walks in and glares at you.",
+"moves": {
+"Fight": "No need for explanation. Just continue do your laundry",
+"Flee": "Abandon the machine and choose another",
+"Fawn": "Ask the owner first and explain the situation",
+"Freeze": "Hesitate while holding the clothes, unsure what to do",
+"Comply": "Stop and wait for the owner without touching anything"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": -1
+}
+],
+"Flee": [
+{
+"trait": "Hustle",
+"delta": -1
+},
+{
+"trait": "Hope",
+"delta": 1
+}
+],
+"Fawn": [
+{
+"trait": "Empathy",
+"delta": 1
+},
+{
+"trait": "Knowledge",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+},
+{
+"id": 88,
+"scenario": "5. It’s rush hour at Union Square and the platform is sweltering. A train pulls in, and while every other car is packed to the brim, you spot one car that is mysteriously empty. You and a few other unsuspecting commuters sprint for the doors just as they open, only to be hit by an overwhelming, stomach-turning smell of rotting trash coming from a corner where someone has left a massive mess. The doors slide shut behind you.",
+"moves": {
+"Fight": "Open doors or move aggressively to another car if possible",
+"Flee": "Leave the car at the next stop immediately",
+"Fawn": "Endure briefly while coordinating calmly with others",
+"Freeze": "Stay stuck and tolerate the smell without action",
+"Comply": "Remain seated and accept the situation"
+},
+"cons": {
+"Fight": [
+{
+"trait": "Hustle",
+"delta": 1
+},
+{
+"trait": "Power",
+"delta": 1
+}
+],
+"Flee": [
+{
+"trait": "Hope",
+"delta": 1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Fawn": [
+{
+"trait": "Knowledge",
+"delta": 1
+},
+{
+"trait": "Empathy",
+"delta": 1
+}
+],
+"Freeze": [
+{
+"trait": "Hope",
+"delta": -1
+},
+{
+"trait": "Hustle",
+"delta": -1
+}
+],
+"Comply": [
+{
+"trait": "Empathy",
+"delta": 1
+}
+]
+}
+}
+]
