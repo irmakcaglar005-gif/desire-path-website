@@ -29,6 +29,7 @@ p{margin:0}
 /* ---------- layout ---------- */
 main{position:relative;z-index:2}
 .section{position:relative;padding:var(--pad) var(--pad);}
+@media (max-width:639px){.section{padding:72px 20px}.section--tight{padding-top:44px;padding-bottom:44px}.hero{padding-top:48px;padding-bottom:64px}}
 .section--tight{padding-top:calc(var(--pad)*.5);padding-bottom:calc(var(--pad)*.5)}
 .section--dark{background:var(--ink);color:var(--card)}
 .section--orange{background:var(--orange-panel);color:var(--card)}
@@ -150,7 +151,7 @@ main{position:relative;z-index:2}
 @keyframes swing{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
 @keyframes swing-arm{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
 @keyframes bob{from{transform:translateY(0)}to{transform:translateY(-2px)}}
-@media (max-width:639px){.walker{width:40px;height:74px}}
+@media (max-width:639px){.walker{width:36px;height:67px}}
 @media (prefers-reduced-motion:reduce){.walker.is-walking .leg-a,.walker.is-walking .leg-b,.walker.is-walking .arm-a,.walker.is-walking .arm-b,.walker.is-walking .bob{animation:none}}
 .walk-hint{position:absolute;z-index:3;font:500 11px var(--mono);letter-spacing:.08em;color:var(--ember);pointer-events:none}
 

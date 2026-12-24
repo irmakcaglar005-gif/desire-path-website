@@ -35,11 +35,11 @@ export default function DesirePath() {
       const mobile = W < 640, tablet = W >= 640 && W < 1024;
       // Laptop: turn in the middle of the empty side margins so landmarks never sit on content.
       const contentLeft = Math.max(120, (W - 1200) / 2);
-      const xa = mobile ? W * 0.7 : tablet ? 34 : contentLeft / 2;
-      const xb = mobile ? W * 0.93 : tablet ? W - 34 : W - contentLeft / 2;
+      const xa = mobile ? W * 0.1 : tablet ? 34 : contentLeft / 2;
+      const xb = mobile ? W * 0.9 : tablet ? W - 34 : W - contentLeft / 2;
       const lmW = mobile ? 64 : tablet ? 84 : Math.min(150, contentLeft - 26);
       const lmH = lmW * 160 / 120 + (mobile ? 0 : 48);
-      const step = mobile ? 620 : tablet ? 760 : 900;
+      const step = mobile ? 560 : tablet ? 760 : 900;
 
       // Everything a landmark must not cover: text, cards, images and colored sections.
       const obstacles = [...document.querySelectorAll(OBSTACLES)].map(el => {
